@@ -1,0 +1,107 @@
+body{
+  margin:0;
+  padding:20px;
+  background:#0f172a;
+  font-family:Arial;
+  color:#e2e8f0;
+}
+
+.container{
+  max-width:700px;
+  margin:auto;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+h1{margin:0;font-size:28px}
+
+.search-area{
+  position:relative;
+}
+
+.search-area input{
+  padding:8px 30px 8px 10px;
+  border-radius:6px;
+  border:none;
+  outline:none;
+  width:180px;
+}
+
+.search-area button{
+  position:absolute;
+  right:5px;
+  top:5px;
+  border:none;
+  background:transparent;
+  cursor:pointer;
+  color:#475569;
+}
+
+.form-section{
+  margin-top:20px;
+  background:#1e293b;
+  padding:15px;
+  border-radius:10px;
+}
+
+#contactForm input{
+  width:100%;
+  margin-bottom:10px;
+  padding:10px;
+  border-radius:6px;
+  border:none;
+}
+
+.btn{
+  padding:10px 14px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.primary{
+  background:#6366f1;
+  color:white;
+  font-weight:bold;
+  width:100%;
+}
+
+.list-section{
+  margin-top:20px;
+}
+
+#contactList{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.contact-card{
+  background:#1e293b;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-left:4px solid #6366f1;
+}
+
+.contact-info div{margin:3px 0}
+
+.actions button{
+  background:transparent;
+  color:#94a3b8;
+  border:none;
+  cursor:pointer;
+  font-size:18px;
+  margin-left:8px;
+}
+
+.actions button.delete{
+  color:#ef4444;
+}

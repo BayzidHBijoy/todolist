@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Contacts App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="header">
+      <h1>📇 Contacts Manager</h1>
+
+      <div class="search-area">
+        <input id="searchInput" placeholder="Search contacts..." />
+        <button id="clearSearch">✕</button>
+      </div>
+    </header>
+
+    <section class="form-section">
+      <form id="contactForm">
+        <input id="nameInput" required placeholder="Full Name" />
+        <input id="numberInput" type="tel" required placeholder="Phone Number" />
+        <input id="gmailInput" type="email" required placeholder="Gmail Address" />
+
+        <button class="btn primary" type="submit">Add Contact</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <ul id="contactList"></ul>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
